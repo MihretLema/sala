@@ -1,0 +1,43 @@
+{
+  "name": "sala-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node node_modules/next/dist/bin/next dev",
+    "build": "node node_modules/next/dist/bin/next build",
+    "start": "node node_modules/next/dist/bin/next start",
+    "lint": "node node_modules/eslint/bin/eslint.js .",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.577.0",
+    "zustand": "^5.0.0",
+    "react-hook-form": "^7.70.0",
+    "@hookform/resolvers": "^5.2.0",
+    "zod": "^4.0.0",
+    "recharts": "^3.6.0",
+    "date-fns": "^4.1.0",
+    "@date-fns/tz": "^1.4.0",
+    "sonner": "^2.0.0",
+    "@fontsource/noto-sans-ethiopic": "^5.2.0",
+    "@radix-ui/react-dialog": "^1.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.1.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "tsx": "^4.21.0"
+  }
+}

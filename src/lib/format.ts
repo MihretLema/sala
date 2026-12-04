@@ -1,0 +1,12 @@
+import { addDays, format } from "date-fns";
+import { TZDate } from "@date-fns/tz";
+export const zone = "Africa/Addis_Ababa";
+export const day = (value:Date|string|number = new Date()) => format(new TZDate(new Date(value),zone),"yyyy-MM-dd");
+export const daysAgo = (offset:number) => day(addDays(new TZDate(new Date(), zone),-offset));
+export const dateTime = (value:string) => new Intl.DateTimeFormat("am-ET",{timeZone:zone,calendar:"gregory",dateStyle:"medium",timeStyle:"short"}).format(new Date(value));
+export const time = (value:string) => new Intl.DateTimeFormat("am-ET",{timeZone:zone,hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(value));
+export const money = (cents:number) => new Intl.NumberFormat("am-ET",{maximumFractionDigits:2}).format(cents/100) + " ብር";
+export const cents = (value:string) => /^\d+(\.\d{1,2})?$/.test(value.trim()) ? Math.round(Number(value)*100) : NaN;
+export const quantity = (value:number) => Math.round(value*1000)/1000;
+export const id = () => globalThis.crypto.randomUUID();
+export const now = () => new Date().toISOString();
